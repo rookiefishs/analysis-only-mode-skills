@@ -14,18 +14,7 @@ This skill is applicable in the following situations:
 - Architecture design discussion phase
 - Technical solution evaluation phase
 
-## Language Requirement
 
-**MUST respond in Chinese for all content**, including:
-- Problem understanding and confirmation
-- Code analysis and review
-- Problem diagnosis and recommendations
-- Confirming questions and clarifications
-- All output reports
-
-The only exceptions: Code file paths and technical terms (e.g., Provider, API, Flutter, Dart) may remain in English.
-
----
 
 ## Workflow
 

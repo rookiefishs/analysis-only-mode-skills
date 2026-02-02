@@ -4,6 +4,39 @@
 
 这是一个专用技能，专注于问题分析、需求理解和解决方案推荐，而不生成代码。
 
+## 快速开始
+
+使用 Skills CLI 安装并使用：
+
+```bash
+# 通过 Skills CLI 安装
+npx skills add rookiefishs/analysis-only-mode-skills
+
+# 或全局安装
+npx skills add rookiefishs/analysis-only-mode-skills -g
+```
+
+安装后，使用以下命令激活：
+```
+/analysis-only-mode
+
+我想分析我的代码架构
+```
+
+## 安装
+
+使用 Skills CLI 安装此技能：
+
+```bash
+npx skills add rookiefishs/analysis-only-mode-skills
+```
+
+或全局安装：
+
+```bash
+npx skills add rookiefishs/analysis-only-mode-skills -g
+```
+
 ## 描述
 
 此技能创建了一个"分析优先"模式，Claude 在此模式下专注于：
@@ -12,8 +45,6 @@
 - 代码审查和建议
 - 架构设计讨论
 - 技术方案评估
-
-**语言要求**：所有回复必须使用中文，技术术语、文件路径和专有名词除外。
 
 ## 适用场景
 

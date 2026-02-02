@@ -4,6 +4,39 @@
 
 A professional skill that focuses on problem analysis, requirement understanding, and solution recommendations without the need to generate code.
 
+## Quick Start
+
+Install and use this skill in seconds:
+
+```bash
+# Install via Skills CLI
+npx skills add rookiefishs/analysis-only-mode-skills
+
+# Or install globally
+npx skills add rookiefishs/analysis-only-mode-skills -g
+```
+
+Once installed, activate with:
+```
+/analysis-only-mode
+
+I want to analyze my code architecture
+```
+
+## Installation
+
+Install this skill using the Skills CLI:
+
+```bash
+npx skills add rookiefishs/analysis-only-mode-skills
+```
+
+Or install globally:
+
+```bash
+npx skills add rookiefishs/analysis-only-mode-skills -g
+```
+
 ## Description
 
 This skill creates an "analysis-first" mode where Claude focuses on:
@@ -12,8 +45,6 @@ This skill creates an "analysis-first" mode where Claude focuses on:
 - Code review and suggestions
 - Architecture design discussions
 - Technical solution evaluation
-
-**Language Requirement**: All responses must be in Chinese, except for technical terms, file paths, and proper nouns.
 
 ## When to Use
 
