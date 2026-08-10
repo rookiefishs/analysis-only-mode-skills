@@ -1,0 +1,4 @@
+interface:
+  display_name: "分析优先模式"
+  short_description: "只做证据分析、代码审查、需求诊断和方案建议，全程不修改文件"
+  default_prompt: "Use $analysis-only-mode to inspect this problem and give evidence-backed recommendations without changing files or generating implementation code."

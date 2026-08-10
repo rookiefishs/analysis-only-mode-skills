@@ -2,7 +2,7 @@
 
 [中文文档](README-zh.md)
 
-A professional skill that focuses on problem analysis, requirement understanding, and solution recommendations without the need to generate code.
+A Codex skill for problem analysis, requirement understanding, code review, and solution recommendations without modifying files or generating implementation code.
 
 ## Quick Start
 
@@ -39,7 +39,7 @@ npx skills add rookiefishs/analysis-only-mode-skills -g
 
 ## Description
 
-This skill creates an "analysis-first" mode where Claude focuses on:
+This skill creates an "analysis-first" mode where Codex focuses on:
 - Understanding and confirming user requirements
 - Analyzing problems and providing solutions
 - Code review and suggestions
@@ -71,9 +71,9 @@ Enter analysis-only mode and help me analyze this problem
 
 ## Workflow
 
-When this skill is activated, Claude will follow these steps:
+When this skill is activated, Codex will follow these steps:
 
-1. **Confirm Understanding**: Rephrase your requirements and verify understanding
+1. **Confirm Understanding**: Rephrase the objective briefly and ask only when ambiguity would change the analysis
 2. **Read Relevant Code**: Examine related files to understand context
 3. **Problem Analysis**: Identify potential issues and root causes
 4. **Solution Recommendations**: Provide solution approaches and implementation steps
@@ -81,16 +81,15 @@ When this skill is activated, Claude will follow these steps:
 
 ## What This Skill Does NOT Do
 
-In analysis-only mode, Claude will NOT:
+In analysis-only mode, Codex will NOT:
 - ❌ Generate any code (including example or pseudo code)
 - ❌ Directly modify files
-- ❌ Execute commands
-- ❌ Start analysis without confirming understanding
-- ❌ Make assumptions without asking the user
+- ❌ Execute commands that modify files, services, databases, accounts, or external state
+- ❌ Present unverified assumptions as confirmed facts
 
 ## What This Skill Does
 
-In analysis-only mode, Claude will:
+In analysis-only mode, Codex will:
 - ✅ Read and analyze files
 - ✅ Search code patterns
 - ✅ List directories
@@ -107,7 +106,7 @@ To exit analysis mode and allow code generation:
 Analysis complete, now please help me implement solution 1
 ```
 
-Claude will then resume normal code generation behavior.
+Codex will then resume normal implementation behavior.
 
 ## Author
 
